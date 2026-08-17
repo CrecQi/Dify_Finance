@@ -1,0 +1,5 @@
+{
+  "name": "dify-accounting-api",
+  "main": "api.js",
+  "compatibility_date": "2026-08-17"
+}
